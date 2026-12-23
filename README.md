@@ -1,6 +1,6 @@
 # ServerRoles
 
-A modern, lightweight role-based permission management plugin for **Paper/Purpur 1.21.11** servers (Java 21).
+A modern, lightweight role-based permission management plugin for **Paper/Purpur 26.4 and 26.4.1** servers (Java 25).
 
 ServerRoles lets you define roles with prefixes, hex colors, permissions, inheritance, and operator status — all managed in-game via a single `/role` command. It includes temporary (timed) role assignments, full PlaceholderAPI support, and multiple storage backends.
 
@@ -37,8 +37,8 @@ ServerRoles lets you define roles with prefixes, hex colors, permissions, inheri
 
 | Requirement     | Version      |
 |-----------------|--------------|
-| Paper or Purpur | **1.21.11**  |
-| Java            | **21+**      |
+| Paper or Purpur | **26.4 and 26.4.1** |
+| Java            | **25+**      |
 
 **Optional:** [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi) for placeholder support.
 
@@ -507,7 +507,7 @@ cd ServerRoles
 # Output: build/libs/ServerRoles-1.0.0.jar
 ```
 
-Requires **Java 21**. The build uses Gradle Kotlin DSL with the Shadow plugin (HikariCP is shaded and relocated).
+Requires **JDK 25**. The build uses Gradle Kotlin DSL with the Shadow plugin (HikariCP is shaded and relocated).
 
 ---
 

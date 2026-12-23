@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "pt.henrique.serverroles"
-version = "2.1.0"
+version = "2.2.0"
 
 repositories {
     mavenCentral()
@@ -14,7 +14,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.140-beta")
+    compileOnly("io.papermc.paper:paper-api:26.4.build.71-alpha")
     compileOnly("me.clip:placeholderapi:2.11.6")
     implementation("com.zaxxer:HikariCP:5.1.0")
 }
@@ -50,5 +50,5 @@ tasks.processResources {
 
 tasks.named("runServer") {
     // Configure the local test server here if needed.
-    // e.g. (this as xyz.jpenilla.runtask.task.RunServer).minecraftVersion("26.3")
+    // e.g. (this as xyz.jpenilla.runtask.task.RunServer).minecraftVersion("26.4")
 }
